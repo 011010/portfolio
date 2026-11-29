@@ -6,6 +6,7 @@
 
 services:
   portfolio:
+    image: ghcr.io/011010/portfolio:${IMAGE_TAG:-latest}
     build:
       context: .
       args:
